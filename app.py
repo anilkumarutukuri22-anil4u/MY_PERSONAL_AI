@@ -87,7 +87,7 @@ if prompt:
         with st.spinner("Thinking..."):
             try:
                 response = client.models.generate_content(
-                    model="gemini-3.8-Flash",
+                    model="gemini-3.8-flash",
                     contents=gemini_contents,
                     config=genai.types.GenerateContentConfig(
     system_instruction="""
